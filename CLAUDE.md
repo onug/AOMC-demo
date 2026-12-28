@@ -175,3 +175,4 @@ live-demo/
 - **Web demo**: Edit `web-demo/lib/vendor-config.ts` — one config file controls branding, control badges, step text, and topology overlay
 - **Live demo**: Copy `live-demo/vendors/starter-python/`, implement check logic, register in `docker-compose.vendor.yml` with `VENDOR_*` env vars
 - **Example config**: `web-demo/lib/vendor-config.cisco.ts` (Cisco HyperShield + Secure Workload, all 6 controls)
+test the intent document to make sure it is sending notifications after someone enters data into the form
